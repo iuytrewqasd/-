@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Microsoft YaHei", sans-serif; background: #f5f6fa; color: #2c3e50; }
+header { text-align: center; padding: 24px 12px 8px; }
+header p { color: #7f8c9b; margin-top: 6px; font-size: 14px; }
+main { display: flex; gap: 16px; padding: 16px; max-width: 1400px; margin: 0 auto; }
+#panel { width: 300px; flex-shrink: 0; }
+#stage { flex: 1; min-width: 0; }
+.card { background: #ffffff; border: 1px solid #e3e6ee; border-radius: 12px; padding: 14px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+.card h2 { font-size: 15px; margin-bottom: 12px; color: #55657a; }
+#dropzone { border: 2px dashed #c0c7d8; border-radius: 10px; padding: 28px 10px; text-align: center; color: #7f8c9b; cursor: pointer; transition: .2s; }
+#dropzone.hover, #dropzone:hover { border-color: #5b6bd5; color: #5b6bd5; }
+.row { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+.row label { display: flex; align-items: center; gap: 5px; font-size: 13px; }
+input[type=number] { width: 64px; background: #f5f6fa; color: #2c3e50; border: 1px solid #d5d9e5; border-radius: 6px; padding: 5px 7px; }
+.chk { display: flex; align-items: center; gap: 6px; font-size: 13px; margin: 8px 0; cursor: pointer; }
+label:has(input[type=range]) { display: block; font-size: 13px; }
+input[type=range] { width: 100%; margin-top: 4px; accent-color: #5b6bd5; }
+button { background: #eef0f8; color: #2c3e50; border: 1px solid #d5d9e5; border-radius: 8px; padding: 8px 12px; cursor: pointer; font-size: 13px; transition: .15s; }
+button:hover { background: #e0e4f2; }
+button.primary { width: 100%; background: #5b6bd5; color: #fff; border: none; font-size: 15px; padding: 11px; margin-top: 10px; }
+button.primary:hover { background: #4a5ac4; }
+#exportCard button { width: 100%; margin-top: 8px; }
+#canvasWrap { text-align: center; overflow: auto; max-height: 78vh; padding: 4px; }
+#canvas { border-radius: 10px; background: #ffffff; image-rendering: auto; }
+#hint { color: #7f8c9b; padding: 40px 0; }
+#stats { width: 100%; border-collapse: collapse; font-size: 13px; }
+#stats th, #stats td { padding: 6px 8px; border-bottom: 1px solid #e3e6ee; text-align: left; }
+.sw { display: inline-block; width: 18px; height: 18px; border-radius: 4px; vertical-align: middle; border: 1px solid rgba(0,0,0,.15); }
+#total { margin-top: 10px; color: #55657a; font-size: 13px; }
