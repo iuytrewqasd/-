@@ -10,8 +10,7 @@
 
 ## 访问
 
-👉 **在线使用**：https://你的用户名.github.io/仓库名/
-
+👉 **在线使用**：https://github.com/iuytrewqasd/-/
 ## 离线使用
 
 下载 Release 里的 `perler-beads-v74.zip`，解压后双击 `启动拼豆.bat`。
